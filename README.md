@@ -174,9 +174,26 @@ Se utilizó Git Flow como estrategia de control de versiones y colaboración.
 
 Las funcionalidades fueron integradas mediante Pull Requests en GitHub.
 
-## Despliegue
 
-El proyecto está preparado para su posterior despliegue en Render.
+## Despliegue en producción
+
+La API se encuentra desplegada exitosamente en Render utilizando Python 3.14.8 y Uvicorn.
+
+- **API REST:** https://prediccion-mantenimiento-n41l.onrender.com
+- **Swagger UI:** https://prediccion-mantenimiento-n41l.onrender.com/docs
+- **ReDoc:** https://prediccion-mantenimiento-n41l.onrender.com/redoc
+
+### Pruebas en producción
+
+| Kilometraje | Resultado | Estado |
+|---|---|---|
+| 100.000 km | $495.238,10 COP | Aprobado |
+| 0 km | $110.714,29 COP | Aprobado |
+| -1.000 km | HTTP 422 - Error de validación | Aprobado |
+
+Las pruebas en producción obtuvieron los mismos resultados que las pruebas realizadas en el entorno local.
+
+El servicio utiliza una instancia gratuita de Render, por lo que la primera solicitud después de un período de inactividad puede tardar más de lo habitual.
 
 ## Equipo de desarrollo
 
